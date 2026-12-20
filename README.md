@@ -10,8 +10,6 @@
 
 ## 導入
 
-非公開リポジトリのあいだは、このリポジトリを読める GitHub の認証が要ります。
-
 ```bash
 claude plugin marketplace add s-hiraoku/hirastack-creative
 claude plugin install hirastack-creative@hirastack-creative
