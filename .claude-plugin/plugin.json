@@ -1,0 +1,23 @@
+{
+  "name": "hirastack-creative",
+  "version": "0.1.0",
+  "description": "Creative skills split out of hirastack: turn text into deterministic infographic animation videos, design multi-cut AI videos that keep a character consistent, and repair broken frames in generated videos.",
+  "author": {
+    "name": "s-hiraoku",
+    "url": "https://github.com/s-hiraoku"
+  },
+  "homepage": "https://github.com/s-hiraoku/hirastack-creative",
+  "repository": "https://github.com/s-hiraoku/hirastack-creative",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "animation",
+    "infographic",
+    "ai-video"
+  ],
+  "skills": [
+    "./skills/animated-infographic-video",
+    "./skills/character-mv-video",
+    "./skills/ai-video-frame-fix"
+  ]
+}

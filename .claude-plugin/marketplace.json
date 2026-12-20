@@ -1,0 +1,22 @@
+{
+  "name": "hirastack-creative",
+  "owner": {
+    "name": "s-hiraoku",
+    "url": "https://github.com/s-hiraoku"
+  },
+  "description": "hirastack creative skills (video), as an installable plugin.",
+  "plugins": [
+    {
+      "name": "hirastack-creative",
+      "source": "./",
+      "description": "Infographic animation videos, multi-cut AI character videos, and frame repair for generated videos.",
+      "category": "creative",
+      "keywords": [
+        "video",
+        "animation",
+        "infographic",
+        "ai-video"
+      ]
+    }
+  ]
+}

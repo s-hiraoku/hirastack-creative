@@ -1,0 +1,37 @@
+name: Verify skills
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  skills:
+    name: Skill structure and scripts
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.11"
+      - name: Install the hirastack skill checker (pinned commit)
+        run: python3 -m pip install "git+https://github.com/s-hiraoku/hirastack@b863f56c66c1c2b626f477f40ab3022100bb45b7"
+      - name: Check every skill's frontmatter, links, manifest and eval cases
+        run: hirastack skills --root . --evals evals
+      - name: Check plugin manifest and marketplace agree
+        run: python3 scripts/check_manifest.py
+      - name: Syntax-check the bundled scripts
+        run: |
+          node --check skills/animated-infographic-video/scripts/render.mjs
+          python3 -m py_compile skills/ai-video-frame-fix/scripts/frame_fix.py
