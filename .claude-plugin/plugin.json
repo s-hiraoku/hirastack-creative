@@ -1,6 +1,6 @@
 {
   "name": "hirastack-creative",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Creative skills split out of hirastack: turn text into deterministic infographic animation videos, design multi-cut AI videos that keep a character consistent, and repair broken frames in generated videos.",
   "author": {
     "name": "s-hiraoku",

@@ -50,4 +50,4 @@ plugin は `version` が変わったときだけ再インストールされま�
 
 ## 出どころ
 
-3つのスキルは hirastack の PR #23（animated-infographic-video）、#24（character-mv-video）、#25（ai-video-frame-fix）の最新版から移しました。旧版にしかなかったテーマ別の作例（`skills/character-mv-video/examples/`）、animated-infographic-video の README、eval 3件は hirastack の #26 から移しました。
+3つのスキルは hirastack の PR #23（animated-infographic-video）、#24（character-mv-video）、#25（ai-video-frame-fix）の最新版から移しました。旧版にしかなかったテーマ別の作例（`skills/character-mv-video/examples/`）、animated-infographic-video の README、eval 3件は hirastack の #26 から移しました。作例3つは X の投稿を参考にしていたため、構成だけを残して本文を書き直しました（参考元は各ファイルに記載）。
