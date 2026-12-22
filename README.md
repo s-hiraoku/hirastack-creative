@@ -38,8 +38,11 @@ CI は Ubuntu で次を確かめます。モデルは呼びません。
 | スキル | ケース | 確かめること |
 | --- | --- | --- |
 | animated-infographic-video | infographic-page-is-deterministic | 短い文章から図解ページを書き、`window.render(t)` で時刻ごとに決定論的に描き、外部リソースに依存せず、入力にない主張を足さない |
+| animated-infographic-video | list-to-card-animation | 渡したリストを内容ごとに形式を変えたカード図解にし、滑らかな遷移と30fpsで描き、中間フレームで被りを確認する |
 | character-mv-video | multicut-prompt-preserves-subject | 指定した尺・比率・テーマ・音声に合わせて、主人公の特徴とモブ分離・秒数付きカット割りを含む貼り付け可能なプロンプトを書き、プレースホルダを残さない |
+| character-mv-video | maid-cafe-mv-from-reference | 置いたリファレンス画像（全身＋顔）とメイド喫茶の作例を参考に3秒カットで構成し、特徴を保ってフレームを確認する |
 | ai-video-frame-fix | analyze-before-generating | いきなり全編を再生成せず、STEP 1 の解析とブラー区別・正常フレームのリファレンス利用・1 枚部分テスト・fps と音声維持を含む 3 段階計画を書く |
+| ai-video-frame-fix | fix-melted-frames-only | 先に解析して破綻区間を特定し、グリッドで一括描き直して差し戻し、修正数と修正率を報告する |
 
 ## リリース
 
@@ -47,4 +50,4 @@ plugin は `version` が変わったときだけ再インストールされま�
 
 ## 出どころ
 
-3つのスキルは hirastack の PR #23（animated-infographic-video）、#24（character-mv-video）、#25（ai-video-frame-fix）の最新版から移しました。
+3つのスキルは hirastack の PR #23（animated-infographic-video）、#24（character-mv-video）、#25（ai-video-frame-fix）の最新版から移しました。旧版にしかなかったテーマ別の作例（`skills/character-mv-video/examples/`）、animated-infographic-video の README、eval 3件は hirastack の #26 から移しました。
